@@ -2099,7 +2099,7 @@ MonoBehaviour:
   m_ExcludeUITouches: 1
   m_ARSessionOrigin: {fileID: 0}
   m_MinScale: 18
-  m_MaxScale: 30
+  m_MaxScale: 45
   m_ElasticRatioLimit: 0
   m_Sensitivity: 0.75
   m_Elasticity: 0.15
